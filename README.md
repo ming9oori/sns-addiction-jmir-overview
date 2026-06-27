@@ -1,6 +1,5 @@
 # SNS Addiction · Digital Phenotyping Pipeline
 
-> **Status:** Under review — *Journal of Medical Internet Research (JMIR)* submission  
 > **Full repository (code + outputs):** private — contact for access
 
 ---
@@ -120,13 +119,6 @@ sns-addiction-jmir/
 - App usage: daily SNS screen time, session count, diversity index
 - Call logs: call frequency, duration, social network size
 - Location: radius of gyration, entropy, home dwell time
-
----
-
-## Ethics
-
-IRB approved — 미래도전연구 용인세브란스병원 (계획변경 포함).  
-Participant data not publicly shared per IRB agreement.
 
 ---
 
