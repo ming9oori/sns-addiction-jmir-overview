@@ -13,15 +13,6 @@ This project investigates whether **passive smartphone sensing** (app usage, cal
 - **Measures:** Bergen Social Media Addiction Scale (BSMAS), Social Media Disorder Scale (SMDS), passive EMA (app, call, location)  
 - **Models:** ElasticNet regression/classification, Random Forest, HistGradientBoosting; participant-level repeated nested CV (M0–M8)
 
-### Key Results (Pipeline run: 2026-06-27)
-
-| Target | Model | Metric | Value |
-|---|---|---|---|
-| PSMU composite (regression) | M7 ElasticNet | R² / Spearman r | 0.247 / 0.472 |
-| PSMU high-risk (classification) | M7 Logistic EN | ROC-AUC / Balanced Acc | 0.701 / 0.650 |
-| SMDS risk (classification) | M7 Logistic EN | ROC-AUC / Balanced Acc | 0.748 / 0.699 |
-| SMDS risk (classification) | M7 HistGradientBoosting | ROC-AUC / Balanced Acc | 0.768 / 0.716 |
-
 ---
 
 ## Repository Structure
